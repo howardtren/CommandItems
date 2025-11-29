@@ -1,0 +1,8 @@
+name: Command Items
+version: '1.0'
+main: io.github.howardtren.commandItems.CommandItems
+api-version: '1.21'
+load: STARTUP
+authors: [ Howard Tren ]
+description: Advanced Keep Inventory Plugin
+website: io.github.howardtren
